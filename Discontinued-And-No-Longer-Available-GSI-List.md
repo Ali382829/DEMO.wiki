@@ -1,3 +1,3 @@
-|Date|Image|Maintainer|Links|Sources|Architecture|Security|		
+|Date|Image|Maintainer|Links|ARM|Security|Android Version|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|20 Aug|LeafOS (Discontinued)|LeafOS Project|[Download](https://leafos.org/wiki/device/leaf_gsi_arm64)| [Gerrit](https://review.leafos.org/) / [Git](https://git.leafos.org/LeafOS-Project/leaf_build) - [Mirror](https://github.com/LeafOS-Project/leaf_build) |ARM64|Aug 2024|
+|20 Aug|LeafOS (Discontinued)|LeafOS Project|Download Not Possible|ARM64|5 Aug 2024|Android 14
